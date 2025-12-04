@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" type="text/css" href="style.css">
+
+    <title>User Registration</title>
+</head>
+<body>
+
+<h2>Registration Form</h2>
+
+<form action="register.php" method="POST">
+
+    Matric: <br>
+    <input type="text" name="matric" required><br><br>
+
+    Name: <br>
+    <input type="text" name="name" required><br><br>
+
+    Password: <br>
+    <input type="password" name="password" required><br><br>
+
+    Role: <br>
+    <select name="role" required>
+        <option value="">Please select</option>
+        <option value="student">Student</option>
+        <option value="lecturer">Lecturer</option>
+    </select>
+    <br><br>
+
+    <button type="submit">Submit</button>
+</form>
+
+</body>
+</html>
